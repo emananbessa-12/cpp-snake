@@ -13,6 +13,3 @@ g++ -o snake main.cpp
 - Arrow key controls
 - Score system
 - Collision detection
-
-## Development Log
-- Day 1: Basic game structure and movement
